@@ -64,6 +64,7 @@ th{color:var(--soft);font-weight:500}
 .frame{position:relative;aspect-ratio:16/9;background:var(--tint);border-radius:8px;overflow:hidden}
 .frame iframe,.frame .slot{position:absolute;inset:0;width:100%;height:100%;border:0}
 .frame .wait{position:absolute;inset:0;display:grid;place-items:center;padding:16px;text-align:center;background:var(--tint)}.frame .wait[hidden]{display:none}
+.frame .sub{position:absolute;left:6px;right:6px;bottom:6px;margin:0;padding:5px 8px;border-radius:6px;background:rgba(0,0,0,.72);color:#fff;font-size:14px;line-height:1.35;text-align:center;pointer-events:none}.frame .sub[hidden]{display:none}.screen.full .frame .sub{font-size:17px;bottom:12px;left:10%;right:10%}
 .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--pole)}
 .clip[data-open] .play{display:none}
 .shut{display:none}
